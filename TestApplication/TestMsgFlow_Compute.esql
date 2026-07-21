@@ -4,6 +4,7 @@ CREATE COMPUTE MODULE TestMsgFlow_Compute
 	CREATE FUNCTION Main() RETURNS BOOLEAN
 	BEGIN
 		-- CALL CopyMessageHeaders();
+		--comment
 		 CALL CopyEntireMessage();
 		RETURN TRUE;
 	END;
