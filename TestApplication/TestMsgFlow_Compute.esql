@@ -4,8 +4,8 @@ CREATE COMPUTE MODULE TestMsgFlow_Compute
 	CREATE FUNCTION Main() RETURNS BOOLEAN
 	BEGIN
 		-- CALL CopyMessageHeaders();
-		--comment
-		 CALL CopyEntireMessage();
+		-- CALL CopyEntireMessage();
+		SET OutputRoot.XMLNSC.Test.Result=TestLibrary.ADD(12,13);
 		RETURN TRUE;
 	END;
 

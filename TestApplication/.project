@@ -3,6 +3,7 @@
 	<name>TestApplication</name>
 	<comment></comment>
 	<projects>
+		<project>TestLibrary</project>
 	</projects>
 	<buildSpec>
 		<buildCommand>

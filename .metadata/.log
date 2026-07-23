@@ -1,0 +1,835 @@
+!SESSION 2026-07-21 10:33:30.312 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b test.bar -a TestApplication -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b test.bar -a TestApplication -cleanBuild
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:31.869
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:31.870
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:31.871
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:31.874
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:31.882
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-21 10:33:36.854
+!MESSAGE 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 10:34:22.764
+!MESSAGE The workspace will exit with unsaved changes in this session.
+!SESSION 2026-07-21 10:35:08.406 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b test.bar -a TestApplication -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b test.bar -a TestApplication -cleanBuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 10:35:09.823
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:35:10.466
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:35:10.467
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:35:10.467
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:35:10.469
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:35:10.473
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-21 10:35:15.570
+!MESSAGE 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 10:36:04.467
+!MESSAGE The workspace will exit with unsaved changes in this session.
+!SESSION 2026-07-21 11:57:49.742 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\BARSTest1.bar -a TestApplication
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\BARSTest1.bar -a TestApplication
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 11:57:51.113
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:57:51.637
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:57:51.638
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:57:51.638
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:57:51.640
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:57:51.647
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-21 11:58:26.188 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\BARSTest1.bar -a TestApplication
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\BARSTest1.bar -a TestApplication
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 11:58:27.467
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:58:27.854
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:58:27.854
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:58:27.855
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:58:27.857
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:58:27.862
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-21 11:59:48.889 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b `C:\temp\JenkinsPipeline\BARSTest1.bar` -a TestApplication -vm C:\Program Files\IBM\ACE\12.0.8.0\tools\\../common/jdk/jre/bin/java.exe -vmargs -Xquickstart -Xms256m -Xmx1024m -Xmnx64m -Xgcpolicy:gencon -Xss2m -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+UseParallelGC -Declipse.p2.data.area=@config.dir/../p2/ -Declipse.exitdata= -jar C:\Program Files\IBM\ACE\12.0.8.0\tools\\plugins/org.eclipse.equinox.launcher_1.5.700.v20200207-2156.jar 
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b `C:\temp\JenkinsPipeline\BARSTest1.bar` -a TestApplication -vm C:\Program Files\IBM\ACE\12.0.8.0\tools\\../common/jdk/jre/bin/java.exe -vmargs -Xquickstart -Xms256m -Xmx1024m -Xmnx64m -Xgcpolicy:gencon -Xss2m -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+UseParallelGC -Declipse.p2.data.area=@config.dir/../p2/ -Declipse.exitdata= -jar C:\Program Files\IBM\ACE\12.0.8.0\tools\\plugins/org.eclipse.equinox.launcher_1.5.700.v20200207-2156.jar 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 11:59:50.146
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:59:50.600
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:59:50.600
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:59:50.601
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:59:50.603
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 11:59:50.609
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-21 12:04:24.151 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\BARSTest1.bar -a TestApplication -vm C:\Program Files\IBM\ACE\12.0.8.0\tools\\../common/jdk/jre/bin/java.exe -vmargs -Xquickstart -Xms256m -Xmx1024m -Xmnx64m -Xgcpolicy:gencon -Xss2m -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+UseParallelGC -Declipse.p2.data.area=@config.dir/../p2/ -Declipse.exitdata= -jar C:\Program Files\IBM\ACE\12.0.8.0\tools\\plugins/org.eclipse.equinox.launcher_1.5.700.v20200207-2156.jar 
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\BARSTest1.bar -a TestApplication -vm C:\Program Files\IBM\ACE\12.0.8.0\tools\\../common/jdk/jre/bin/java.exe -vmargs -Xquickstart -Xms256m -Xmx1024m -Xmnx64m -Xgcpolicy:gencon -Xss2m -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+UseParallelGC -Declipse.p2.data.area=@config.dir/../p2/ -Declipse.exitdata= -jar C:\Program Files\IBM\ACE\12.0.8.0\tools\\plugins/org.eclipse.equinox.launcher_1.5.700.v20200207-2156.jar 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 12:04:26.273
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:04:27.038
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:04:27.039
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:04:27.041
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:04:27.045
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:04:27.058
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-21 12:12:18.286 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\BARS\Test1.bar -a TestApplication
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\BARS\Test1.bar -a TestApplication
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 12:12:19.586
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:12:20.012
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:12:20.013
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:12:20.013
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:12:20.015
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 12:12:20.022
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-21 12:12:23.619
+!MESSAGE 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 12:12:41.421
+!MESSAGE The workspace will exit with unsaved changes in this session.
+!SESSION 2026-07-21 14:54:16.007 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\BARSTest1.bar -a TestApplication -vm C:\Program Files\IBM\ACE\12.0.8.0\tools\\../common/jdk/jre/bin/java.exe -vmargs -Xquickstart -Xms256m -Xmx1024m -Xmnx64m -Xgcpolicy:gencon -Xss2m -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+UseParallelGC -Declipse.p2.data.area=@config.dir/../p2/ -Declipse.exitdata= -jar C:\Program Files\IBM\ACE\12.0.8.0\tools\\plugins/org.eclipse.equinox.launcher_1.5.700.v20200207-2156.jar 
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\BARSTest1.bar -a TestApplication -vm C:\Program Files\IBM\ACE\12.0.8.0\tools\\../common/jdk/jre/bin/java.exe -vmargs -Xquickstart -Xms256m -Xmx1024m -Xmnx64m -Xgcpolicy:gencon -Xss2m -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+UseParallelGC -Declipse.p2.data.area=@config.dir/../p2/ -Declipse.exitdata= -jar C:\Program Files\IBM\ACE\12.0.8.0\tools\\plugins/org.eclipse.equinox.launcher_1.5.700.v20200207-2156.jar 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-21 14:54:17.351
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 14:54:17.988
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 14:54:17.988
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 14:54:17.989
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 14:54:17.991
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 14:54:18.002
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:01:02.396 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b testb.bar -a TestApplication
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b testb.bar -a TestApplication
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:01:03.511
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:03.982
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:03.983
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:03.983
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:03.985
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:03.990
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-23 10:01:07.631
+!MESSAGE 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:01:26.799
+!MESSAGE The workspace will exit with unsaved changes in this session.
+!SESSION 2026-07-23 10:01:50.267 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b testb.bar -a TestApplication
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline\ -b testb.bar -a TestApplication
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:01:51.327
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:51.819
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:51.819
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:51.820
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:51.821
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:01:51.826
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-23 10:01:55.242
+!MESSAGE 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:02:12.190
+!MESSAGE The workspace will exit with unsaved changes in this session.
+!SESSION 2026-07-23 10:02:23.713 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b testb.bar -a TestApplication -cleanbuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline\ -b testb.bar -a TestApplication -cleanbuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:02:24.773
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:02:25.263
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:02:25.264
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:02:25.264
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:02:25.266
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:02:25.270
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-23 10:02:28.805
+!MESSAGE 
+!SESSION 2026-07-23 10:03:39.667 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b testb.bar -a TestApplication -l TestLibrary -cleanbuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline\ -b testb.bar -a TestApplication -l TestLibrary -cleanbuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:03:40.730
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:03:40.947
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:03:40.948
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:03:40.948
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:03:40.950
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:03:40.957
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-23 10:03:43.723
+!MESSAGE 
+!SESSION 2026-07-23 10:04:10.851 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a TestApplication -l TestLibrary -cleanbuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline\ -b C:\temp\JenkinsPipeline\testb.bar -a TestApplication -l TestLibrary -cleanbuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:04:11.941
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:04:12.174
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:04:12.174
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:04:12.175
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:04:12.178
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:04:12.185
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-23 10:04:14.741
+!MESSAGE 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:06:19.450
+!MESSAGE The workspace will exit with unsaved changes in this session.
+!SESSION 2026-07-23 10:07:19.021 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a TestApplication -l TestLibrary -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline\ -b C:\temp\JenkinsPipeline\testb.bar -a TestApplication -l TestLibrary -cleanBuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:07:20.115
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:07:20.631
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:07:20.632
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:07:20.632
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:07:20.634
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:07:20.638
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-23 10:07:24.132
+!MESSAGE 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:09:29.829
+!MESSAGE The workspace will exit with unsaved changes in this session.
+!SESSION 2026-07-23 10:12:34.786 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanbuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline\ -b C:\temp\JenkinsPipeline\testb.bar -a TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanbuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:12:36.037
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:12:36.637
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:12:36.640
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:12:36.641
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:12:36.645
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:12:36.652
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:17:40.862 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanbuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline\ -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanbuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:17:42.046
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:17:42.453
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:17:42.453
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:17:42.454
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:17:42.456
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:17:42.463
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:18:02.456 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanbuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanbuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:18:03.657
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:04.069
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:04.070
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:04.070
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:04.072
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:04.077
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:18:52.016 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:18:53.275
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:53.761
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:53.762
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:53.762
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:53.764
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:18:53.771
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:20:00.856 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:20:02.033
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:20:02.472
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:20:02.473
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:20:02.473
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:20:02.475
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:20:02.480
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:26:48.713 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:26:50.067
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:26:50.779
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:26:50.780
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:26:50.781
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:26:50.783
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:26:50.797
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:27:05.844 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -p C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -p C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:27:07.005
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:27:07.496
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:27:07.497
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:27:07.497
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:27:07.499
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:27:07.505
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:28:03.582 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication C:\temp\JenkinsPipeline\TestLibrary -cleanBuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:28:04.742
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:28:05.240
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:28:05.241
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:28:05.242
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:28:05.245
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:28:05.251
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:29:43.276 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:29:44.445
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:29:45.041
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:29:45.042
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:29:45.043
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:29:45.046
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:29:45.054
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:43:43.225 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:43:44.923
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:43:45.758
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:43:45.759
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:43:45.759
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:43:45.762
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:43:45.768
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:44:19.081 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:44:20.340
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:20.876
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:20.877
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:20.877
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:20.880
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:20.888
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:44:39.402 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b testb.bar
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b testb.bar
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:44:40.697
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:41.150
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:41.150
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:41.151
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:41.154
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:44:41.160
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:46:20.470 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanbuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a C:\temp\JenkinsPipeline\TestApplication -l C:\temp\JenkinsPipeline\TestLibrary -cleanbuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:46:21.841
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:46:22.331
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:46:22.332
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:46:22.333
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:46:22.334
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:46:22.340
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+!SESSION 2026-07-23 10:47:06.815 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b C:\temp\JenkinsPipeline\testb.bar -a TestApplication -l TestLibrary -cleanbuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline -b C:\temp\JenkinsPipeline\testb.bar -a TestApplication -l TestLibrary -cleanbuild
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:47:08.110
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:47:08.621
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:47:08.622
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:47:08.622
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:47:08.625
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-23 10:47:08.633
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'
+
+!ENTRY com.ibm.etools.mft.uri 0 0 2026-07-23 10:47:12.938
+!MESSAGE 
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-07-23 10:49:20.913
+!MESSAGE The workspace will exit with unsaved changes in this session.

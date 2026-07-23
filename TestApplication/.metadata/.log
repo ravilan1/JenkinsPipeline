@@ -1,0 +1,25 @@
+!SESSION 2026-07-21 10:33:10.356 -----------------------------------------------
+eclipse.buildId=4.15.0.I20200420-1602
+java.fullversion=8.0.7.11 - pwa6480sr7fp11-20220601_01(SR7 FP11)
+JRE 1.8.0 Windows 11 amd64-64-Bit Compressed References 20220511_28614 (JIT enabled, AOT enabled)
+OpenJ9   - 844d750
+OMR      - d297a72
+IBM      - 7175f82
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -b test.bar -a TestApplication -cleanBuild
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -showlocation -product com.ibm.etools.msgbroker.tooling.ide -application com.ibm.etools.mft.bar.cmdline.mqsicreatebar -data C:\temp\JenkinsPipeline\TestApplication -b test.bar -a TestApplication -cleanBuild
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:13.602
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:13.604
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'com.ibm.etools.mft.gef.emf' register a package for 'http://www.ibm.com/wbi/2005/eflow_utility'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:13.605
+!MESSAGE Both 'com.ibm.etools.mft.fcb' and 'com.ibm.etools.mft.pattern.capture.annotation' register a package for 'http://www.ibm.com/patternAnnotation/2010'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:13.611
+!MESSAGE Both 'com.ibm.etools.mft.gef.emf' and 'org.eclipse.emf.ecore' register a package for 'http://www.eclipse.org/emf/2002/Ecore'
+
+!ENTRY org.eclipse.emf.ecore 2 0 2026-07-21 10:33:13.637
+!MESSAGE Both 'com.ibm.etools.javaee.core' and 'com.ibm.etools.mft.service.model' register an extension parser for 'application'

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pluginspace>
+<plugin id="MQTTNodes" version="12.0.8.0"/>
+<plugin id="com.ibm.broker.xternal.plugins.jobexecutionnodes" version="1.0.0.201307270034"/>
+<plugin id="com.ibm.etools.mft.connector.loopback" version="12.0.8.0"/>
+<plugin id="com.ibm.etools.mft.connector.salesforce" version="12.0.8.0"/>
+<plugin id="com.ibm.etools.mft.mapping.codegen.esql" version="12.0.8.0"/>
+</pluginspace>
